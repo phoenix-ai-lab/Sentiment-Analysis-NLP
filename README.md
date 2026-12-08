@@ -35,6 +35,3 @@ pip install pandas scikit-learn nltk spacy transformers torch wordcloud textblob
 python -m spacy download en_core_web_sm
 jupyter notebook NLP.ipynb
 ```
-
----
-> 🔗 Developer: [Kalyankumar Sandireddy](https://kalyankumar-sandireddy.online)
